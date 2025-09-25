@@ -1,0 +1,4 @@
+telugu
+english
+hindi
+maths
